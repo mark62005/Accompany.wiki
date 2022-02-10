@@ -3,9 +3,9 @@
 2. Add your changes `git add .`
 
 3. Commit your changes `git commit <COMMIT_MESSAGE>`
-> Remarks for Commit Message:
-* > First word: Verb and Capitalized
-* > Try to be descriptive
+* > Remarks for Commit Message:
+* * > First word: Verb and Capitalized
+* * > Try to be descriptive
 
 4. Push your changes to your branch `git push -u origin <YOUR_NAME>`
 
