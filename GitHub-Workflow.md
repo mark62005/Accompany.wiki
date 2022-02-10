@@ -13,8 +13,8 @@
 
 5. **Create** a pull request -> "**dev**" branch
 
-6. Code review by Mark
+6. **Code review** by Mark
  
-7. QA (Testing) by Sasa
+7. **QA (Testing)** by Sasa
 
-8. Merge with "**main**" branch by Mark
+8. **Merge** with "**main**" branch by Mark
