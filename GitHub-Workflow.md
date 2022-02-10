@@ -1,6 +1,6 @@
-1. Go to your project directory `cd _PROJECT_DIRECTORY_PATH_`
+1. Go to your project directory `cd PROJECT_DIRECTORY_PATH`
 
-1. **Create** a new branch `git checkout -b _YOUR_NAME_` / **Switch** to your own branch `git checkout YOUR_NAME`
+1. **Create** a new branch `git checkout -b YOUR_NAME` / **Switch** to your own branch `git checkout YOUR_NAME`
 
 2. **Add** your changes `git add .`
 
