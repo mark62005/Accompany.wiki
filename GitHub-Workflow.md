@@ -1,6 +1,6 @@
-1. Create a new branch `git checkout -b <your_name>` / Switch to your own branch `git checkout <your_name>`
+1. Create a new branch `git checkout -b <YOUR_NAME>` / Switch to your own branch `git checkout <YOUR_NAME>`
 
-2. Commit and push your change to that branch
+2. Add `git add .`, Commit `git commit <COMMIT_MESSAGE>` and push your changes to that branch `git push -u origin <YOUR_NAME>`
 
 3. Create a pull request -> "dev" branch
 
