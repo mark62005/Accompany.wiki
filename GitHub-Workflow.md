@@ -1,4 +1,4 @@
-1. Create a new branch `git checkout -b <your_name>`
+1. Create a new branch `git checkout -b <your_name>` / Switch to your own branch `git checkout <your_name>`
 
 2. Commit and push your change to that branch
 
